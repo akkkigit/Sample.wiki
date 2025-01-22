@@ -1,6 +1,7 @@
+#Table of Contents
+1. [My Topic Title](#Sample-1)
 
-
-# Sample Work
+# Sample 1
 
 | Information type | Description |
  --- | ---
